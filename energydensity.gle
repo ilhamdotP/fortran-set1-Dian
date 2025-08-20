@@ -1,0 +1,81 @@
+size 13 11
+
+
+
+amove 0.5 0.5
+begin graph
+
+    nobox
+    size 13 11
+
+    xaxis min 0 max 1200 dticks 200 hei .7
+!    xaxis hei .7
+    xticks length 0.3
+    yaxis min 0 max 300 dticks 50 hei .7
+!    yaxis min 0 hei .7
+    yticks length 0.3
+
+	xtitle "\epsilon (MeV/fm^3)" hei .7
+	ytitle "P(MeV/fm^3)" hei .7
+
+
+! 	data "SINPA_PTANG2_set1.dat" d1=c3,c1
+! 	d1 line lstyle 1 lwidth 0.07 color black
+
+! 	data "SINPA_PTANG2_set1.dat" d2=c3,c2
+! 	d2 line lstyle 2 lwidth 0.07 color blue 
+
+ 	data "SINPA_PTANG2_set1.dat" d3=c4,c1
+  	d3 line lstyle 3 lwidth 0.07 color black
+
+! 	data "SINPA_FSUMI_set2.dat" d3=c3,c5
+! 	d3 line lstyle 3 lwidth 0.07 color red 
+ 
+ ! 	data "SINPA_FSUMI_set3.dat" d4=c3,c5
+ !	d4 line lstyle 4 lwidth 0.07 color magenta
+
+ !	data "SINPA_FSUMI_set4.dat" d5=c3,c5
+ !	d5 line lstyle 5 lwidth 0.07 color yellow
+ 
+ !	data "SINPA_FSUMI_set5.dat" d6=c3,c5
+ !	d6 line lstyle 6 lwidth 0.07 color green
+
+ !	data "SINPA_FSUMI_set6.dat" d7=c3,c5
+ !	d7 line lstyle 4 lwidth 0.07 color purple
+ 
+ !	data "SINPA_FSUMI_set7.dat" d8=c3,c5
+ !	d8 line lstyle 5 lwidth 0.07 color green
+
+! 	data "SINPA_FSUMI_set8.dat" d9=c3,c5
+ !	d9 line lstyle 4 lwidth 0.07 color green
+ 
+ !      let d93 =1.97 from 5 to 25
+ !      let d94 =2.05 from 5 to 25 
+       
+       
+ !      data "SINPA_PTANG2_set1.dat" d91=c4
+
+ !      d91 line color magenta 
+
+!       fill d92,x2 color magenta
+!     fill d91,x2 color magenta
+!     fill d93,d94 color grey  
+
+end graph
+
+begin key
+
+	nobox
+	position tr
+	hei .5
+!	line lstyle 1 color black   lwidth 0.07 text "Pr"
+! 	line lstyle 2 color blue     lwidth 0.07 text "Pt"
+ 	line lstyle 3 color black   lwidth 0.07 text
+!	line lstyle 4 color magenta     lwidth 0.07 text "set 3"
+ !	line lstyle 5 color yellow     lwidth 0.07 text "set 4"
+ !	line lstyle 6 color green     lwidth 0.07 text "set 5"
+ !	line lstyle 4 color purple     lwidth 0.07 text "set 3"
+ !	line lstyle 5 color green     lwidth 0.07 text "set 3"
+ !	line lstyle 4 color green     lwidth 0.07 text "set 3"
+
+end key

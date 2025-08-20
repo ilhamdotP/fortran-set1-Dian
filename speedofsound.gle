@@ -1,0 +1,35 @@
+size 17 15.5
+
+amove 2.5 2
+begin graph
+
+    nobox
+	size 14 13
+    fullsize
+
+    xaxis hei .7
+    xticks length 0.3
+    xtitle "R(km)" hei .8
+ 
+    yaxis hei .7
+    yticks length 0.3
+    ytitle "v^2" hei .8
+
+    data "SINPA_PTANG2_set1_new2.dat" d1=c3,c5
+    d1 line lstyle 1 lwidth 0.03 color black	
+    
+    data "SINPA_PTANG2_set1_new2.dat" d2=c3,c6
+    d2 line lstyle 2 lwidth 0.03 color blue
+
+
+end graph
+
+begin key
+
+	nobox
+	position tr
+	hei .5
+	line lstyle 1 color black   lwidth 0.07 text "v_r^2"
+ 	line lstyle 2 color blue     lwidth 0.07 text "v_t^2"
+
+end key

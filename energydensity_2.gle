@@ -1,0 +1,34 @@
+size 13 11
+
+
+
+amove 0.5 0.5
+begin graph
+
+    nobox
+    size 13 11
+
+    xaxis min 0 max 1200 dticks 200 hei .7
+    xticks length 0.3
+    yaxis min 0 max 300 dticks 50 hei .7
+    yticks length 0.3
+
+	xtitle "\epsilon (MeV/fm^3)" hei .7
+	ytitle "P(MeV/fm^3)" hei .7
+
+
+
+ 	data "SINPA_PTANG2_set1.dat" d3=c4,c1
+  	d3 line lstyle 3 lwidth 0.07 color black
+
+
+end graph
+
+begin key
+
+	nobox
+	position tr
+	hei .5
+ 	line lstyle 3 color black   lwidth 0.07 text
+
+end key
